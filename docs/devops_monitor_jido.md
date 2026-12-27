@@ -128,7 +128,7 @@ defmodule DevopsMonitor.Analyst do
     Jido.AI.Agent.start_link(
       agent: __MODULE__,
       ai: [
-        model: {:anthropic, model: "claude-sonnet-4-6"},
+        model: {:openai, model: "gpt-4o-mini"},
         prompt: analyst_prompt(),
         tools: [
           DevopsMonitor.Tools.QueryMetrics,
